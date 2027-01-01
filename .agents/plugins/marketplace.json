@@ -39,18 +39,6 @@
         "authentication": "ON_INSTALL"
       },
       "category": "Productivity"
-    },
-    {
-      "name": "wizact-health-fitness",
-      "source": {
-        "source": "local",
-        "path": "./wizact-marketplace/plugins/wizact-health-fitness"
-      },
-      "policy": {
-        "installation": "AVAILABLE",
-        "authentication": "ON_INSTALL"
-      },
-      "category": "Health & Fitness"
     }
   ]
 }
